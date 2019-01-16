@@ -4,7 +4,7 @@ Uradjeno:
    1. Promenjena pozicija kamere
    2. Dodati su objekti koji ce predstavljati osnovu iznad kojih ce se tacka kretati
    3. Dodat je kod za postavljanje osvetljenja i materijala, ali nije jos primenjen
-   4. Udvojena je tacka i postavljena na vrh poslednje kocke na "tlu"
+   4. Udvojena je tacka i postavljena na vrh poslednje kocke na osnovi
 
   
 Problemi:

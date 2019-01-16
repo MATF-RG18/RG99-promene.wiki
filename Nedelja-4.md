@@ -8,3 +8,6 @@ Uradjeno:
 Plan za dalje:
 1. Resiti problem renderovanja baze kupe
 2. Uvesti kliping ravan kojom ce kupa polako nestajati sve do baze kupe koja ce ostati vidljiva 
+
+![](https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/cetvrta.gif)
+![]( https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/cetvrta02.gif)

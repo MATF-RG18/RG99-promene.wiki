@@ -9,6 +9,7 @@ Uradjeno:
 *  Dodata je tekstura vodene povrsine, kao i neba, ali su primenjene (pod komentarom).
 *  Dodat je ispis imena i prezimena na ekran.
 
+![](https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/sesta.png)
 
 
 

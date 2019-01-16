@@ -19,4 +19,4 @@ Uraditi dalje:
     1. Uvesti da se interaktivno menja pogled na objekte
     2. Resiti problem osvetljenja i materijala 
  
-
+![](https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/2.png)

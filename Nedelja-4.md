@@ -1,7 +1,7 @@
 Urađeno:
 
 1. Udvojena sfera (sfera u programu predstavlja tačku) i te dve tačke su spojene i predstavljaju duž
-2. Rotacijom novonastale prave oko z ose, gde je jedno teme fiksirano, nastaje kupa
+2. Rotacijom novonastale duži oko jedne tačke oko z ose, nastala je konusna površ
 3. Uveden je tajmer za sva kretanja i korisnik pokrece svako kretanje pomocu tastature
 4. Uveden interaktivni pogled na objekte, pogled levo, desno, gore, dole i zumiranje. 
 

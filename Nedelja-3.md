@@ -10,3 +10,5 @@ Uradjeno:
 
 Plan za dalje:
 S obzirom da su svi dosadasnji problemi reseni, sledeci korak je da se interativno menja pogled na objekte.
+
+![](https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/3.png)

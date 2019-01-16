@@ -8,4 +8,4 @@ Uradjeno:
 Plan za dalje:
 1. Dodati kvadrat od kog ce nastati kocka
 
-![]( https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/cetvrta02.gif)
+![](https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/kornet.gif)

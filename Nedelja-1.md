@@ -18,3 +18,6 @@ Uraditi dalje:
 2. Postaviti tlo ispod sfere
 3. Udvojiti sferu i uvesti vezu izmedju sfere sa pocetka i novoudvojene sfere
 4. Resiti probleme
+
+
+![](https://github.com/MATF-RG18/RG99-promene/blob/master/Screenshot/1.png)
